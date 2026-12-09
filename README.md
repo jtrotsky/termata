@@ -11,8 +11,8 @@ There are nine pictures:
 - `moon`, tonight's phase and the next full or new moon
 - `year`, a dot for each day, with Auckland's public holidays
 - `gulf`, a different part of the Hauraki Gulf each time
-- `gecko`, a Northland green gecko (*Naultinus grayii*) on a mānuka twig, with
-  new markings each time
+- `gecko`, a Northland green gecko (*Naultinus grayii*) curled up like a koru,
+  with new markings each time
 - `beastie` and `orb`, FreeBSD's own logos, read from the boot loader
 
 The stats are the OS, uptime, load, jail count, memory used and how full each ZFS
